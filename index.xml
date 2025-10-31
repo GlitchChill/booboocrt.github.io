@@ -1,0 +1,90 @@
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title> ~-~-~-&gt;_&lt;) </title>
+        <link>https://booboocrt.com/</link>
+        <description>Hugo theme - LoveIt</description>
+        <generator>Hugo -- gohugo.io</generator><language>zh-CN</language><managingEditor>1574726350@qq.com (Azad-eng)</managingEditor>
+            <webMaster>1574726350@qq.com (Azad-eng)</webMaster><copyright>This work is licensed under a Creative Commons Attribution-NonCommercial 4.0 International License.</copyright><lastBuildDate>Tue, 28 Oct 2025 19:14:01 &#43;0800</lastBuildDate>
+            <atom:link href="https://booboocrt.com/index.xml" rel="self" type="application/rss+xml" />
+        <item>
+    <title>自媒体AI油管创作课程总大纲</title>
+    <link>https://booboocrt.com/%E8%87%AA%E5%AA%92%E4%BD%93ai%E6%B2%B9%E7%AE%A1%E5%88%9B%E4%BD%9C%E8%AF%BE%E7%A8%8B%E6%80%BB%E5%A4%A7%E7%BA%B2/</link>
+    <pubDate>Tue, 28 Oct 2025 19:14:01 &#43;0800</pubDate>
+    <author>Azad-eng</author>
+    <guid>https://booboocrt.com/%E8%87%AA%E5%AA%92%E4%BD%93ai%E6%B2%B9%E7%AE%A1%E5%88%9B%E4%BD%9C%E8%AF%BE%E7%A8%8B%E6%80%BB%E5%A4%A7%E7%BA%B2/</guid>
+    <description><![CDATA[课程总体目标 帮助学员理解油管生态与创作逻辑。 掌握从内容策划、拍摄、剪辑到]]></description>
+</item>
+<item>
+    <title>入门与认知</title>
+    <link>https://booboocrt.com/01%E5%85%A5%E9%97%A8%E4%B8%8E%E8%AE%A4%E7%9F%A5/</link>
+    <pubDate>Tue, 28 Oct 2025 19:12:18 &#43;0800</pubDate>
+    <author>Azad-eng</author>
+    <guid>https://booboocrt.com/01%E5%85%A5%E9%97%A8%E4%B8%8E%E8%AE%A4%E7%9F%A5/</guid>
+    <description><![CDATA[AI自媒体创作——入门与认知 课程目标 让学员理解自媒体的价值与发展潜力 熟悉]]></description>
+</item>
+<item>
+    <title>mysql常用语句</title>
+    <link>https://booboocrt.com/sql/</link>
+    <pubDate>Mon, 22 May 2023 00:00:00 &#43;0000</pubDate>
+    <author>Azad-eng</author>
+    <guid>https://booboocrt.com/sql/</guid>
+    <description><![CDATA[mysql常用语句总结]]></description>
+</item>
+<item>
+    <title>mysql数据库 | 数据类型 八大约束 三大范式</title>
+    <link>https://booboocrt.com/constraint/</link>
+    <pubDate>Mon, 22 May 2023 00:00:00 &#43;0000</pubDate>
+    <author>Azad-eng</author>
+    <guid>https://booboocrt.com/constraint/</guid>
+    <description><![CDATA[用于确保数据库的数据满足特定的规则]]></description>
+</item>
+<item>
+    <title>羽毛球初学者指南</title>
+    <link>https://booboocrt.com/badminton/</link>
+    <pubDate>Thu, 11 May 2023 10:53:58 &#43;0800</pubDate>
+    <author>Azad-eng</author>
+    <guid>https://booboocrt.com/badminton/</guid>
+    <description><![CDATA[有目的的练习及更规律地训练：每周尝试和练习至少 2-3 次，自己或与伙伴一起练习，并在心中有一个明确的目标的情况下练习特定的技能。]]></description>
+</item>
+<item>
+    <title>Maven</title>
+    <link>https://booboocrt.com/maven/</link>
+    <pubDate>Wed, 10 May 2023 16:20:05 &#43;0800</pubDate>
+    <author>Azad-eng</author>
+    <guid>https://booboocrt.com/maven/</guid>
+    <description><![CDATA[Maven简介 是一个软件项目管理及自动构建工具，主要解决了软件构建的两方]]></description>
+</item>
+<item>
+    <title>hugo建站笔记</title>
+    <link>https://booboocrt.com/hugo/</link>
+    <pubDate>Wed, 10 May 2023 00:00:00 &#43;0000</pubDate>
+    <author>Azad-eng</author>
+    <guid>https://booboocrt.com/hugo/</guid>
+    <description><![CDATA[BLOG相关 1. 打开本地博客 1 $ hugo server -e production --disableFastRender --port=1515 -D 2. 更新博客网站内容流程 step1- 关闭]]></description>
+</item>
+<item>
+    <title>《约翰·克利斯朵夫》</title>
+    <link>https://booboocrt.com/Christophe/</link>
+    <pubDate>Mon, 27 Feb 2023 00:00:00 &#43;0000</pubDate>
+    <author>Azad-eng</author>
+    <guid>https://booboocrt.com/Christophe/</guid>
+    <description><![CDATA[书签 📝 ？ 思想没有任何作用 无论什么思想，都不是靠它本身去征服人心，而是靠它]]></description>
+</item>
+<item>
+    <title>git&amp;github</title>
+    <link>https://booboocrt.com/git/</link>
+    <pubDate>Sun, 26 Feb 2023 00:00:00 &#43;0000</pubDate>
+    <author>Azad-eng</author>
+    <guid>https://booboocrt.com/git/</guid>
+    <description><![CDATA[Github配置ssh免密登录 step1 生成密钥对 1 $ ssh-keygen -t rsa -C &#34;test@email.com&#34; step2 检查电脑系统用]]></description>
+</item>
+<item>
+    <title>像素艺术提示词专栏</title>
+    <link>https://booboocrt.com/PixelArt/</link>
+    <pubDate>Sun, 26 Feb 2023 00:00:00 &#43;0000</pubDate>
+    <author>Azad-eng</author>
+    <guid>https://booboocrt.com/PixelArt/</guid>
+    <description><![CDATA[（来自于Grok） 提示词参考 A charming pixel-art aesthetic of a tiny fox barista making coffee in an espresso coffee machine in a treehouse cafe with a]]></description>
+</item>
+</channel>
+</rss>

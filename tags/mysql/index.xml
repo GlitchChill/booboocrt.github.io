@@ -1,0 +1,24 @@
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>MySQL - 标签 -  ~-~-~-&gt;_&lt;) </title>
+        <link>https://booboocrt.com/tags/mysql/</link>
+        <description>MySQL - 标签 -  ~-~-~-&gt;_&lt;) </description>
+        <generator>Hugo -- gohugo.io</generator><language>zh-CN</language><managingEditor>1574726350@qq.com (Azad-eng)</managingEditor>
+            <webMaster>1574726350@qq.com (Azad-eng)</webMaster><copyright>This work is licensed under a Creative Commons Attribution-NonCommercial 4.0 International License.</copyright><lastBuildDate>Mon, 22 May 2023 00:00:00 &#43;0000</lastBuildDate><atom:link href="https://booboocrt.com/tags/mysql/" rel="self" type="application/rss+xml" /><item>
+    <title>mysql常用语句</title>
+    <link>https://booboocrt.com/sql/</link>
+    <pubDate>Mon, 22 May 2023 00:00:00 &#43;0000</pubDate>
+    <author>Azad-eng</author>
+    <guid>https://booboocrt.com/sql/</guid>
+    <description><![CDATA[mysql常用语句总结]]></description>
+</item>
+<item>
+    <title>mysql数据库 | 数据类型 八大约束 三大范式</title>
+    <link>https://booboocrt.com/constraint/</link>
+    <pubDate>Mon, 22 May 2023 00:00:00 &#43;0000</pubDate>
+    <author>Azad-eng</author>
+    <guid>https://booboocrt.com/constraint/</guid>
+    <description><![CDATA[用于确保数据库的数据满足特定的规则]]></description>
+</item>
+</channel>
+</rss>
